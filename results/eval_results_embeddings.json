@@ -1,0 +1,54 @@
+{
+ "dataset": "SQuAD dev v1.1 (CC BY-SA 4.0), https://rajpurkar.github.io/SQuAD-explorer/",
+ "model": "all-MiniLM-L6-v2",
+ "runs": [
+  {
+   "backend": "emb:all-MiniLM-L6-v2",
+   "chunk_size": "passage",
+   "overlap": 0,
+   "n_chunks": 60,
+   "n_questions": 120,
+   "recall@1": 0.775,
+   "recall@5": 0.9417,
+   "recall@10": 0.9833,
+   "mrr@10": 0.845,
+   "ndcg@10": 0.8786
+  },
+  {
+   "backend": "emb:all-MiniLM-L6-v2",
+   "chunk_size": 800,
+   "overlap": 160,
+   "n_chunks": 79,
+   "n_questions": 120,
+   "recall@1": 0.7917,
+   "recall@5": 0.95,
+   "recall@10": 0.9833,
+   "mrr@10": 0.8574,
+   "ndcg@10": 0.8882
+  },
+  {
+   "backend": "emb:all-MiniLM-L6-v2",
+   "chunk_size": 400,
+   "overlap": 80,
+   "n_chunks": 155,
+   "n_questions": 120,
+   "recall@1": 0.75,
+   "recall@5": 0.9083,
+   "recall@10": 0.9833,
+   "mrr@10": 0.828,
+   "ndcg@10": 0.8652
+  },
+  {
+   "backend": "emb:all-MiniLM-L6-v2",
+   "chunk_size": 200,
+   "overlap": 0,
+   "n_chunks": 235,
+   "n_questions": 120,
+   "recall@1": 0.8417,
+   "recall@5": 0.9583,
+   "recall@10": 0.9917,
+   "mrr@10": 0.8905,
+   "ndcg@10": 0.9149
+  }
+ ]
+}

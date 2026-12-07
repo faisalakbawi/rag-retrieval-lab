@@ -1,0 +1,101 @@
+{
+ "dataset": "SQuAD dev v1.1 (CC BY-SA 4.0), https://rajpurkar.github.io/SQuAD-explorer/",
+ "runs": [
+  {
+   "backend": "tfidf",
+   "chunk_size": "passage",
+   "overlap": 0,
+   "n_chunks": 60,
+   "n_questions": 120,
+   "recall@1": 0.725,
+   "recall@5": 0.95,
+   "recall@10": 0.9667,
+   "mrr@10": 0.8175,
+   "ndcg@10": 0.8546
+  },
+  {
+   "backend": "tfidf",
+   "chunk_size": 800,
+   "overlap": 160,
+   "n_chunks": 79,
+   "n_questions": 120,
+   "recall@1": 0.725,
+   "recall@5": 0.9333,
+   "recall@10": 0.975,
+   "mrr@10": 0.8166,
+   "ndcg@10": 0.8556
+  },
+  {
+   "backend": "tfidf",
+   "chunk_size": 400,
+   "overlap": 80,
+   "n_chunks": 155,
+   "n_questions": 120,
+   "recall@1": 0.675,
+   "recall@5": 0.925,
+   "recall@10": 0.975,
+   "mrr@10": 0.79,
+   "ndcg@10": 0.8358
+  },
+  {
+   "backend": "tfidf",
+   "chunk_size": 200,
+   "overlap": 0,
+   "n_chunks": 235,
+   "n_questions": 120,
+   "recall@1": 0.8083,
+   "recall@5": 0.9333,
+   "recall@10": 0.975,
+   "mrr@10": 0.8661,
+   "ndcg@10": 0.8925
+  },
+  {
+   "backend": "bm25",
+   "chunk_size": "passage",
+   "overlap": 0,
+   "n_chunks": 60,
+   "n_questions": 120,
+   "recall@1": 0.8417,
+   "recall@5": 0.95,
+   "recall@10": 0.975,
+   "mrr@10": 0.8898,
+   "ndcg@10": 0.9106
+  },
+  {
+   "backend": "bm25",
+   "chunk_size": 800,
+   "overlap": 160,
+   "n_chunks": 79,
+   "n_questions": 120,
+   "recall@1": 0.825,
+   "recall@5": 0.95,
+   "recall@10": 0.9667,
+   "mrr@10": 0.8805,
+   "ndcg@10": 0.9019
+  },
+  {
+   "backend": "bm25",
+   "chunk_size": 400,
+   "overlap": 80,
+   "n_chunks": 155,
+   "n_questions": 120,
+   "recall@1": 0.8083,
+   "recall@5": 0.9417,
+   "recall@10": 0.975,
+   "mrr@10": 0.8691,
+   "ndcg@10": 0.895
+  },
+  {
+   "backend": "bm25",
+   "chunk_size": 200,
+   "overlap": 0,
+   "n_chunks": 235,
+   "n_questions": 120,
+   "recall@1": 0.8083,
+   "recall@5": 0.95,
+   "recall@10": 0.9667,
+   "mrr@10": 0.8665,
+   "ndcg@10": 0.8914
+  }
+ ]
+}

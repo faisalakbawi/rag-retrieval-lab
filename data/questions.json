@@ -1,0 +1,602 @@
+[
+ {
+  "id": "57296d571d04691400779413",
+  "question": "What is the only divisor besides 1 that a prime number can have?",
+  "gold_passage_id": "p000"
+ },
+ {
+  "id": "57296d571d04691400779414",
+  "question": "What are numbers greater than 1 that can be divided by 3 or more numbers called?",
+  "gold_passage_id": "p000"
+ },
+ {
+  "id": "57296f293f37b319004783a3",
+  "question": "What is the name of the property that designates a number as being prime or not?",
+  "gold_passage_id": "p001"
+ },
+ {
+  "id": "57296f293f37b319004783a4",
+  "question": "What is the name of the process which confirms the primality of a number n?",
+  "gold_passage_id": "p001"
+ },
+ {
+  "id": "572970c11d04691400779463",
+  "question": "How many prime numbers exist?",
+  "gold_passage_id": "p002"
+ },
+ {
+  "id": "572970c11d04691400779464",
+  "question": "Who established the amount of prime numbers in existence?",
+  "gold_passage_id": "p002"
+ },
+ {
+  "id": "5729727baf94a219006aa437",
+  "question": "What is the name of the supposition that any number larger than 2 can be represented as the sum of two primes?",
+  "gold_passage_id": "p003"
+ },
+ {
+  "id": "5729727baf94a219006aa438",
+  "question": "What is the name of the supposition that there are infinite pairs of primes whose difference is 2?",
+  "gold_passage_id": "p003"
+ },
+ {
+  "id": "572973f76aef051400154f0a",
+  "question": " Any even number larger than what cannot be considered prime?",
+  "gold_passage_id": "p004"
+ },
+ {
+  "id": "572973f76aef051400154f0b",
+  "question": "What are the specific divisors of all even numbers larger than 2?",
+  "gold_passage_id": "p004"
+ },
+ {
+  "id": "57297547af94a219006aa45b",
+  "question": "What number did early Greeks not regard as a true number?",
+  "gold_passage_id": "p005"
+ },
+ {
+  "id": "57297547af94a219006aa45c",
+  "question": "Who included 1 as the first prime number in the mid 18th century?",
+  "gold_passage_id": "p005"
+ },
+ {
+  "id": "57297781af94a219006aa4a3",
+  "question": "Which theorem would be invalid if the number 1 were considered prime?",
+  "gold_passage_id": "p006"
+ },
+ {
+  "id": "57297781af94a219006aa4a4",
+  "question": "The sieve of Eratosthenes would not be valid if what were true?",
+  "gold_passage_id": "p006"
+ },
+ {
+  "id": "572978f91d046914007794d3",
+  "question": "What is the name of the Egyptian papyrus that suggests that they may have had knowledge of prime numbers?",
+  "gold_passage_id": "p007"
+ },
+ {
+  "id": "572978f91d046914007794d4",
+  "question": "What civilization was the first known to clearly study prime numbers?",
+  "gold_passage_id": "p007"
+ },
+ {
+  "id": "57297a276aef051400154f88",
+  "question": "In what year did Pierre de Fermat declare Fermat's little theorem?",
+  "gold_passage_id": "p008"
+ },
+ {
+  "id": "57297a276aef051400154f89",
+  "question": "Besides Leibniz, what other mathematician proved the validity of Fermat's little theorem?",
+  "gold_passage_id": "p008"
+ },
+ {
+  "id": "57297bc9af94a219006aa4c7",
+  "question": "What is the most elemental way to test the primality of any integer n?",
+  "gold_passage_id": "p009"
+ },
+ {
+  "id": "57297bc9af94a219006aa4c8",
+  "question": "What makes the method of trial division more efficient?",
+  "gold_passage_id": "p009"
+ },
+ {
+  "id": "57297d421d046914007794e5",
+  "question": "How many modern types of primality tests for general numbers n are there? ",
+  "gold_passage_id": "p010"
+ },
+ {
+  "id": "57297d421d046914007794e6",
+  "question": "What is the name of one type of modern primality test?",
+  "gold_passage_id": "p010"
+ },
+ {
+  "id": "57297ed93f37b3190047845f",
+  "question": "What is one straightforward case of a probabilistic test?",
+  "gold_passage_id": "p011"
+ },
+ {
+  "id": "57297ed93f37b31900478460",
+  "question": "What does the Fermat primality test depend upon?",
+  "gold_passage_id": "p011"
+ },
+ {
+  "id": "572980f9af94a219006aa4d1",
+  "question": "Of what form are Sophie Germain primes?",
+  "gold_passage_id": "p012"
+ },
+ {
+  "id": "572980f9af94a219006aa4d2",
+  "question": "Of what form are Mersenne primes?",
+  "gold_passage_id": "p012"
+ },
+ {
+  "id": "572982e66aef051400154f92",
+  "question": "What is the name of one type of computing method that is used to find prime numbers?",
+  "gold_passage_id": "p013"
+ },
+ {
+  "id": "572982e66aef051400154f93",
+  "question": "In what year was the Great Internet Mersenne Prime Search project conducted?",
+  "gold_passage_id": "p013"
+ },
+ {
+  "id": "572985011d04691400779501",
+  "question": "What is name of the function used for the largest integer not greater than the number in question?",
+  "gold_passage_id": "p014"
+ },
+ {
+  "id": "572985011d04691400779502",
+  "question": "Who first proved Bertrand's postulate?",
+  "gold_passage_id": "p014"
+ },
+ {
+  "id": "572987e46aef051400154fa2",
+  "question": "What is another way to state the condition that infinitely many primes can exist only if a and q are coprime?",
+  "gold_passage_id": "p015"
+ },
+ {
+  "id": "572987e46aef051400154fa3",
+  "question": "If a and q are coprime, which theorem holds that an arithmetic progression has an infinite number of primes?",
+  "gold_passage_id": "p015"
+ },
+ {
+  "id": "572989846aef051400154fc0",
+  "question": "What function is related to prime numbers?",
+  "gold_passage_id": "p016"
+ },
+ {
+  "id": "572989846aef051400154fc1",
+  "question": "What type of value would the zeta function have if there were finite primes?",
+  "gold_passage_id": "p016"
+ },
+ {
+  "id": "57298ef11d0469140077952d",
+  "question": "When was the Riemann hypothesis proposed?",
+  "gold_passage_id": "p017"
+ },
+ {
+  "id": "57298ef11d0469140077952e",
+  "question": "According to the Riemann hypothesis, all zeroes of the \u03b6-function have real part equal to 1/2 except for what values of s?",
+  "gold_passage_id": "p017"
+ },
+ {
+  "id": "57299021af94a219006aa50c",
+  "question": "Which conjecture holds that every even integer n greater than 2 can be expressed as a sum of two primes?",
+  "gold_passage_id": "p018"
+ },
+ {
+  "id": "57299021af94a219006aa50b",
+  "question": "When did Landau propose his four conjectural problems?",
+  "gold_passage_id": "p018"
+ },
+ {
+  "id": "572991943f37b319004784a1",
+  "question": "What conjecture holds that there is an infinite amount of twin primes?",
+  "gold_passage_id": "p019"
+ },
+ {
+  "id": "572991943f37b319004784a2",
+  "question": "What is a twin prime?",
+  "gold_passage_id": "p019"
+ },
+ {
+  "id": "57299326af94a219006aa515",
+  "question": "Besides the study of prime numbers, what general theory was considered the official example of pure mathematics?",
+  "gold_passage_id": "p020"
+ },
+ {
+  "id": "57299326af94a219006aa516",
+  "question": "What British mathematician took pride in doing work that he felt had no military benefit?",
+  "gold_passage_id": "p020"
+ },
+ {
+  "id": "572995d46aef051400154fe8",
+  "question": "Assuming p is a prime other than 2 or 5, then, according to Fermat's theorem, what type of decimal will 1/p always be?",
+  "gold_passage_id": "p021"
+ },
+ {
+  "id": "572995d46aef051400154fe9",
+  "question": "According to Fermat's theorem, what period does 1/p always have assuming p is prime that is not 2 or 5?",
+  "gold_passage_id": "p021"
+ },
+ {
+  "id": "572996c73f37b319004784b3",
+  "question": "What is one type of public key cryptography algorithm?",
+  "gold_passage_id": "p022"
+ },
+ {
+  "id": "572996c73f37b319004784b4",
+  "question": "What is another type of public key cryptography algorithm?",
+  "gold_passage_id": "p022"
+ },
+ {
+  "id": "572998673f37b319004784d5",
+  "question": "What type of insect employs the use of prime numbers in its evolutionary strategy?",
+  "gold_passage_id": "p023"
+ },
+ {
+  "id": "572998673f37b319004784d6",
+  "question": "Where do cicadas spend the majority of their lives?",
+  "gold_passage_id": "p023"
+ },
+ {
+  "id": "57299a6f6aef051400155016",
+  "question": "What does the word prime generally suggest?",
+  "gold_passage_id": "p024"
+ },
+ {
+  "id": "57299a6f6aef051400155017",
+  "question": "For a field F containing 0 and 1, what would be the prime field?",
+  "gold_passage_id": "p024"
+ },
+ {
+  "id": "57299c2c6aef051400155020",
+  "question": "What is the name of an algebraic structure in which addition, subtraction and multiplication are defined?",
+  "gold_passage_id": "p025"
+ },
+ {
+  "id": "57299c2c6aef051400155021",
+  "question": "What is one general concept that applies to elements of commutative rings?",
+  "gold_passage_id": "p025"
+ },
+ {
+  "id": "57299d1c1d04691400779581",
+  "question": "What theorem remains valid in unique factorization domains?",
+  "gold_passage_id": "p026"
+ },
+ {
+  "id": "57299d1c1d04691400779582",
+  "question": "What is one example of a unique factorization domain?",
+  "gold_passage_id": "p026"
+ },
+ {
+  "id": "57299ec43f37b3190047850d",
+  "question": "In what theory is the idea of a number exchanged with that of an ideal?",
+  "gold_passage_id": "p027"
+ },
+ {
+  "id": "57299ec43f37b3190047850e",
+  "question": "What type of ideals generalize prime elements?",
+  "gold_passage_id": "p027"
+ },
+ {
+  "id": "5729a03f1d04691400779593",
+  "question": "What are the points of algebro-geometric objects?",
+  "gold_passage_id": "p028"
+ },
+ {
+  "id": "5729a03f1d04691400779594",
+  "question": "What does factorization of prime ideals approximate?",
+  "gold_passage_id": "p028"
+ },
+ {
+  "id": "5729a26d6aef05140015505a",
+  "question": "What happens to the norm when a number is multiplied by p?",
+  "gold_passage_id": "p029"
+ },
+ {
+  "id": "5729a26d6aef05140015505b",
+  "question": "To what may general global fields be transferred to or from?",
+  "gold_passage_id": "p029"
+ },
+ {
+  "id": "5729a3716aef05140015506a",
+  "question": "Which French composer wrote ametrical music using prime numbers?",
+  "gold_passage_id": "p030"
+ },
+ {
+  "id": "5729a3716aef05140015506b",
+  "question": "What is one work by Olivier Messiaen?",
+  "gold_passage_id": "p030"
+ },
+ {
+  "id": "5705e26d75f01819005e76d4",
+  "question": "What is Southern California often abbreviated as?",
+  "gold_passage_id": "p031"
+ },
+ {
+  "id": "5705e26d75f01819005e76d5",
+  "question": "Despite being traditionall described as \"eight counties\", how many counties does this region actually have?",
+  "gold_passage_id": "p031"
+ },
+ {
+  "id": "5705e3f252bb89140068966a",
+  "question": "Which coastline does Southern California touch?",
+  "gold_passage_id": "p032"
+ },
+ {
+  "id": "5705e3f252bb89140068966b",
+  "question": "How many metropolitan areas does Southern California's population encompass?",
+  "gold_passage_id": "p032"
+ },
+ {
+  "id": "5705e63175f01819005e7720",
+  "question": "The cities of Los Angeles and San Diego are a part of which state?",
+  "gold_passage_id": "p033"
+ },
+ {
+  "id": "5705e63175f01819005e7721",
+  "question": "What is the population of Los Angeles?",
+  "gold_passage_id": "p033"
+ },
+ {
+  "id": "5705eb3375f01819005e7764",
+  "question": "What is the name given to the district that is associated with the motion picture industry?",
+  "gold_passage_id": "p034"
+ },
+ {
+  "id": "5705eb3375f01819005e7765",
+  "question": "Which city does the Hollywood district belong to?",
+  "gold_passage_id": "p034"
+ },
+ {
+  "id": "5705ec1675f01819005e776e",
+  "question": "Other than surf, what other culture is southern California home to?",
+  "gold_passage_id": "p035"
+ },
+ {
+  "id": "5705ec1675f01819005e776f",
+  "question": "What is the name of the professional skateboarder that lives in southern California?",
+  "gold_passage_id": "p035"
+ },
+ {
+  "id": "5705edcd52bb8914006896ca",
+  "question": "Geographically speaking, where is California's north - south midway point in terms of latitude?",
+  "gold_passage_id": "p036"
+ },
+ {
+  "id": "5705edcd52bb8914006896cb",
+  "question": "How many miles south of San Jose is the north - south midway point located?",
+  "gold_passage_id": "p036"
+ },
+ {
+  "id": "5705eee952bb8914006896de",
+  "question": "Which country used to rule California?",
+  "gold_passage_id": "p037"
+ },
+ {
+  "id": "5705eee952bb8914006896df",
+  "question": "Los Angeles is in the lower part of what?",
+  "gold_passage_id": "p037"
+ },
+ {
+  "id": "5705f09e75f01819005e77a4",
+  "question": "Other than land laws, what else were the Californios dissatisfied with?",
+  "gold_passage_id": "p038"
+ },
+ {
+  "id": "5705f09e75f01819005e77a5",
+  "question": "What was the name given to the regions in which the pro - slavery southerners lived?",
+  "gold_passage_id": "p038"
+ },
+ {
+  "id": "5705f36452bb891400689718",
+  "question": "Which organizations most commonly divide and promote the state?",
+  "gold_passage_id": "p039"
+ },
+ {
+  "id": "5705f36452bb891400689719",
+  "question": "Other than the Automobile Club of Southern California, what other AAA Auto Club chose to simplify the divide?",
+  "gold_passage_id": "p039"
+ },
+ {
+  "id": "5705f7c875f01819005e77dc",
+  "question": "Where does southern California's megalopolis standard in terms of population nationwide?",
+  "gold_passage_id": "p040"
+ },
+ {
+  "id": "5705f7c875f01819005e77dd",
+  "question": "Although southern california consts of a heavily developed urban environment, how much of it has been left undeveloped?",
+  "gold_passage_id": "p040"
+ },
+ {
+  "id": "5705fb7f52bb891400689750",
+  "question": "What is the main gap to continued urbanization?",
+  "gold_passage_id": "p041"
+ },
+ {
+  "id": "5705fb7f52bb891400689751",
+  "question": "Other than the San Diego metropolitan area, what other area are the communities along Interstates 15 and 215 connected with?",
+  "gold_passage_id": "p041"
+ },
+ {
+  "id": "5705fc3a52bb89140068976a",
+  "question": "What kind of climate does southern California maintain?",
+  "gold_passage_id": "p042"
+ },
+ {
+  "id": "5705fc3a52bb89140068976b",
+  "question": "Other than many sunny days, what characteristic is typical for the climate in souther California?",
+  "gold_passage_id": "p042"
+ },
+ {
+  "id": "5705fd8475f01819005e7841",
+  "question": "The region spans starting at islands found in which body of water?",
+  "gold_passage_id": "p043"
+ },
+ {
+  "id": "5705fd8475f01819005e7840",
+  "question": "What term best describes southern California's collection of landscapes?",
+  "gold_passage_id": "p043"
+ },
+ {
+  "id": "5705fec152bb89140068977a",
+  "question": "How many earthquakes does southern California experience in a year?",
+  "gold_passage_id": "p044"
+ },
+ {
+  "id": "5705fec152bb89140068977b",
+  "question": "Generally speaking, what size are the earthquakes that hit southern California?",
+  "gold_passage_id": "p044"
+ },
+ {
+  "id": "5705ffde52bb891400689784",
+  "question": "Which fault can produce a magnitude earthquake of 8.0?",
+  "gold_passage_id": "p045"
+ },
+ {
+  "id": "5705ffde52bb891400689785",
+  "question": "What magnitude of earthquake can many faults produce?",
+  "gold_passage_id": "p045"
+ },
+ {
+  "id": "570602fa52bb89140068979e",
+  "question": "Southern California's distinctive regions are divided culturally, politically and what other trait?",
+  "gold_passage_id": "p046"
+ },
+ {
+  "id": "570602fa52bb89140068979f",
+  "question": "Outside of national recognition, what other kind of recognition do some of the cities get?",
+  "gold_passage_id": "p046"
+ },
+ {
+  "id": "570603c475f01819005e7882",
+  "question": "Southern California had a population of 22,680,010 according to the census from which year?",
+  "gold_passage_id": "p047"
+ },
+ {
+  "id": "570603c475f01819005e7883",
+  "question": "What does southern California have a reputation for?",
+  "gold_passage_id": "p047"
+ },
+ {
+  "id": "5706074552bb8914006897d4",
+  "question": "What is the name associated with the eight areas that make up a part of southern California?",
+  "gold_passage_id": "p048"
+ },
+ {
+  "id": "5706074552bb8914006897d5",
+  "question": "How many extended metropolitan areas are there?",
+  "gold_passage_id": "p048"
+ },
+ {
+  "id": "570607f575f01819005e78b4",
+  "question": "What is the largest city in all of California?",
+  "gold_passage_id": "p049"
+ },
+ {
+  "id": "570607f575f01819005e78b5",
+  "question": "What is the population of the second largest city in California?",
+  "gold_passage_id": "p049"
+ },
+ {
+  "id": "5706094b52bb8914006897de",
+  "question": "What resource is the economy of southern California depedent on?",
+  "gold_passage_id": "p050"
+ },
+ {
+  "id": "5706094b52bb8914006897df",
+  "question": "Southern California is most famous for tourism and what notably named district?",
+  "gold_passage_id": "p050"
+ },
+ {
+  "id": "57060a1175f01819005e78d2",
+  "question": "Motion pictures, petroleum and aircraft manufacturing have been major industries since which decade?",
+  "gold_passage_id": "p051"
+ },
+ {
+  "id": "57060a1175f01819005e78d3",
+  "question": "What characteristic best describes the agricultural regions that could be found?",
+  "gold_passage_id": "p051"
+ },
+ {
+  "id": "57060cc352bb89140068980e",
+  "question": "Downtown Burbank is an example of what kind of district?",
+  "gold_passage_id": "p052"
+ },
+ {
+  "id": "57060cc352bb89140068980f",
+  "question": "Downtown Santa Monica and Downtown Glendale are a part of which area?",
+  "gold_passage_id": "p052"
+ },
+ {
+  "id": "57060eaf75f01819005e7910",
+  "question": "Which county is developing its business center?",
+  "gold_passage_id": "p053"
+ },
+ {
+  "id": "57060eaf75f01819005e7911",
+  "question": "Where are international corporations headquartered?",
+  "gold_passage_id": "p053"
+ },
+ {
+  "id": "57060f3e75f01819005e7922",
+  "question": "What is the central business district of San Diego?",
+  "gold_passage_id": "p054"
+ },
+ {
+  "id": "57060f3e75f01819005e7923",
+  "question": "Other than its main central  business district, where are the majority of San Diego's business districts located?",
+  "gold_passage_id": "p054"
+ },
+ {
+  "id": "570610b275f01819005e792a",
+  "question": "What is the second busiest airport in the United States?",
+  "gold_passage_id": "p055"
+ },
+ {
+  "id": "570610b275f01819005e792b",
+  "question": "What is the metric they use to determine how busy airports are?",
+  "gold_passage_id": "p055"
+ },
+ {
+  "id": "5706139252bb891400689864",
+  "question": "What is the moniker that is being used to describe the region's diversified technology?",
+  "gold_passage_id": "p056"
+ },
+ {
+  "id": "5706139252bb891400689865",
+  "question": "What kind of universities is the region famous for?",
+  "gold_passage_id": "p056"
+ },
+ {
+  "id": "5706143575f01819005e7950",
+  "question": "The Los Angeles Rams are an example of what kind of sports team?",
+  "gold_passage_id": "p057"
+ },
+ {
+  "id": "5706143575f01819005e7951",
+  "question": "The Los Angeles Clippers are a team belonging to which sport?",
+  "gold_passage_id": "p057"
+ },
+ {
+  "id": "5733a5f54776f41900660f45",
+  "question": "What was Maria Curie the first female recipient of?",
+  "gold_passage_id": "p058"
+ },
+ {
+  "id": "5733a5f54776f41900660f48",
+  "question": "What year was Casimir Pulaski born in Warsaw?",
+  "gold_passage_id": "p058"
+ },
+ {
+  "id": "57336755d058e614000b5a3d",
+  "question": "Over how many species of trees can be found in the Saxon Garden?",
+  "gold_passage_id": "p059"
+ },
+ {
+  "id": "57336755d058e614000b5a3f",
+  "question": "What is a popular strolling destination for the Varsovians?",
+  "gold_passage_id": "p059"
+ }
+]

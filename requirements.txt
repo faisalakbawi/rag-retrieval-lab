@@ -1,0 +1,3 @@
+pytest>=8.0
+# Optional, only for eval/run_embeddings.py (not needed for tests or CI):
+# sentence-transformers>=3.0
